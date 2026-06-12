@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <h2>Sign in form</h2>
+    <form action="/submit" method="post">
+        <label for="name" >Name : </label>
+        <input type="text" id="name" placeholder="Pls enter name" required>
+        <br><br>
+        
+        <label for="dob" >DOB : </label>
+        <input type="date" id="dob" placeholder="Pls enter date of birth" required>
+        <br><br>
+
+        <label for="email">Email : </label>
+        <input type="email" id="email" placeholder="Pls enter email">
+        <br><br>
+
+        <label for="pass">Password : </label>
+        <input type="password" id="pass" placeholder="Pls enter password" minlength="6">
+        <br><br>
+
+        <label for="num">Number : </label>
+        <input type="number" id="num" placeholder="Pls enter number">
+        <br><br>
+
+        <label for="gender">Gender : </label>
+        <input type="radio" id="gender" name="gender">Male
+        <input type="radio" id="gender" name="gender">Female
+        <br><br>
+        
+        <label for="hobby">Hobby : </label>
+        <input type="checkbox" name="hobby" id="hobby">Watching anime
+        <input type="checkbox" name="hobby" id="hobby">Dance
+        <input type="checkbox" name="hobby" id="hobby">Workout
+        <br><br>
+        
+        <label for="addr">Address : </label>
+        <textarea name="addr" id="addr" cols="20" rows="5"></textarea>
+        <br><br>
+        
+        <label for="degree">Degree : </label>
+        <select name="degree" id="degree">
+            <option value=""></option>
+            <option value="btech">B.Tech</option>
+            <option value="bba">BBA</option>
+            <option value="bca">BCA</option>
+        </select>
+        <br><br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+</body>
+</html>
